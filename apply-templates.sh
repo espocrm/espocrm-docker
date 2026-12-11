@@ -63,7 +63,7 @@ for version; do
 			gawk -f "$jqt" Dockerfile-$template.template
 		} > "$dir/Dockerfile"
 
-		cp docker-*.sh "$dir"/
-		cp entrypoint-utils.sh "$dir"/
+		cp -a docker-*.sh "$dir"/
+		cp -a entrypoint-utils.sh "$dir"/
 	done
 done
