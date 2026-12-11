@@ -46,7 +46,7 @@ jobs:
         if: matrix.variant == 'apache'
         uses: docker/build-push-action@v6
         with:
-          context: ./latest/apache
+          context: ./10.1/apache
           platforms: linux/386,linux/amd64,linux/arm/v5,linux/arm/v7,linux/arm64/v8
           push: true
           labels: ${{ steps.meta.outputs.labels }}
@@ -70,7 +70,7 @@ jobs:
         if: matrix.variant == 'fpm'
         uses: docker/build-push-action@v6
         with:
-          context: ./latest/fpm
+          context: ./10.1/fpm
           platforms: linux/386,linux/amd64,linux/arm/v5,linux/arm/v7,linux/arm64/v8
           push: true
           labels: ${{ steps.meta.outputs.labels }}
@@ -90,7 +90,7 @@ jobs:
         if: matrix.variant == 'fpm-alpine'
         uses: docker/build-push-action@v6
         with:
-          context: ./latest/fpm-alpine
+          context: ./10.1/fpm-alpine
           platforms: linux/386,linux/amd64,linux/arm/v6,linux/arm/v7,linux/arm64/v8
           push: true
           labels: ${{ steps.meta.outputs.labels }}
