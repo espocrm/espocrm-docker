@@ -8,7 +8,7 @@
     "distributions": {
       "apache": "apache-trixie",
       "fpm": "fpm-trixie",
-      "fpm-alpine": "fpm-alpine3.23"
+      "fpm-alpine": "fpm-alpine3.25"
     },
     "downloadUrl": "https://www.espocrm.com/downloads/EspoCRM-10.0.13.zip",
     "phpVersion": "8.4",
@@ -34,7 +34,7 @@
     "distributions": {
       "apache": "apache-trixie",
       "fpm": "fpm-trixie",
-      "fpm-alpine": "fpm-alpine3.23"
+      "fpm-alpine": "fpm-alpine3.25"
     },
     "downloadUrl": "https://www.espocrm.com/downloads/EspoCRM-10.1.6.zip",
     "phpVersion": "8.4",

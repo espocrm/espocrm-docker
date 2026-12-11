@@ -21,7 +21,7 @@ config='{
 	"distributions": {
 		"apache": "apache-trixie",
 		"fpm": "fpm-trixie",
-		"fpm-alpine": "fpm-alpine3.23"
+		"fpm-alpine": "fpm-alpine3.25"
 	},
 	"templates": {
 		"apache": "debian",
