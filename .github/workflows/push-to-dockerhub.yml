@@ -99,10 +99,10 @@ jobs:
             espocrm/espocrm:${{ steps.get_version.outputs.version }}-fpm-alpine
             espocrm/espocrm:${{ steps.get_version.outputs.major }}.${{ steps.get_version.outputs.minor }}-fpm-alpine
             espocrm/espocrm:${{ steps.get_version.outputs.major }}-fpm-alpine
-            espocrm/espocrm:fpm-alpine3.23
-            espocrm/espocrm:${{ steps.get_version.outputs.version }}-fpm-alpine3.23
-            espocrm/espocrm:${{ steps.get_version.outputs.major }}.${{ steps.get_version.outputs.minor }}-fpm-alpine3.23
-            espocrm/espocrm:${{ steps.get_version.outputs.major }}-fpm-alpine3.23
+            espocrm/espocrm:fpm-alpine3.25
+            espocrm/espocrm:${{ steps.get_version.outputs.version }}-fpm-alpine3.25
+            espocrm/espocrm:${{ steps.get_version.outputs.major }}.${{ steps.get_version.outputs.minor }}-fpm-alpine3.25
+            espocrm/espocrm:${{ steps.get_version.outputs.major }}-fpm-alpine3.25
           cache-from: type=gha,scope=fpm-alpine
           cache-to: type=gha,mode=max,scope=fpm-alpine
 
