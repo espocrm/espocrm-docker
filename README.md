@@ -11,9 +11,9 @@ Article map:
 
 ### Usage
 
-Use a prebuilt version for a production instance, https://hub.docker.com/r/espocrm/espocrm.
+Use a prebuilt version for a production instance, https://hub.docker.com/_/espocrm.
 
-```
+```yaml
 services:
 
   espocrm-db:
@@ -35,7 +35,7 @@ services:
       retries: 3
 
   espocrm:
-    image: espocrm/espocrm
+    image: espocrm
     container_name: espocrm
     environment:
       ESPOCRM_DATABASE_PLATFORM: Mysql
@@ -55,7 +55,7 @@ services:
       - 8080:80
 
   espocrm-daemon:
-    image: espocrm/espocrm
+    image: espocrm
     container_name: espocrm-daemon
     volumes:
       - espocrm:/var/www/html
@@ -65,7 +65,7 @@ services:
     entrypoint: docker-daemon.sh
 
   espocrm-websocket:
-    image: espocrm/espocrm
+    image: espocrm
     container_name: espocrm-websocket
     environment:
       ESPOCRM_CONFIG_USE_WEB_SOCKET: "true"
@@ -92,7 +92,7 @@ Run `docker compose up -d`, wait for it to initialize completely, and visit `htt
 
 Example `docker-compose.yml`:
 
-```
+```yaml
 services:
 
   espocrm-db:
@@ -116,7 +116,7 @@ services:
   espocrm:
     container_name: espocrm
     build:
-      context: ./apache
+      context: ./10.1/apache
       dockerfile: Dockerfile
     environment:
       ESPOCRM_DATABASE_PASSWORD: database_password
