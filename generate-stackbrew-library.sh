@@ -4,6 +4,10 @@ set -Eeuo pipefail
 
 defaultVariant="apache"
 
+declare -A aliases=(
+	[10.1]='10 latest'
+)
+
 self="$(basename "$BASH_SOURCE")"
 cd "$(dirname "$(readlink -f "$BASH_SOURCE")")"
 
@@ -64,19 +68,17 @@ for version; do
 
 		distribution="$(jq -r '.[env.version].distributions[env.variant]' versions.json)"
 
-		declare -a tags=("$variant" "$distribution" "$fullVersion-$variant" "$fullVersion-$distribution")
+		versionAliases=( "$fullVersion" "$version" ${aliases[$version]:-} )
 
-		tags+=("$(expr "$fullVersion" : '\([0-9]*.[0-9]*\)')-$variant")
-		tags+=("$(expr "$fullVersion" : '\([0-9]*.[0-9]*\)')-$distribution")
-
-		tags+=("$(expr "$fullVersion" : '\([0-9]*\)')-$variant")
-		tags+=("$(expr "$fullVersion" : '\([0-9]*\)')-$distribution")
+		declare -a tags=()
+		for alias in "${versionAliases[@]}"; do
+			tags+=("$alias-$variant" "$alias-$distribution")
+		done
+		# "latest-apache" -> "apache"
+		tags=( "${tags[@]//latest-/}" )
 
 		if [ "$defaultVariant" == "$variant" ]; then
-			tags+=("latest")
-			tags+=("$fullVersion")
-			tags+=("$(expr "$fullVersion" : '\([0-9]*.[0-9]*\)')")
-			tags+=("$(expr "$fullVersion" : '\([0-9]*\)')")
+			tags+=("${versionAliases[@]}")
 		fi
 
 		echo
