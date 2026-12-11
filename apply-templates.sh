@@ -15,6 +15,16 @@ fi
 versions="$(jq -r 'keys | map(@sh) | join(" ")' versions.json)"
 eval "set -- $versions"
 
+# remove directories which are no longer in versions.json
+for dir in [0-9]*.[0-9]*/; do
+	[ -d "$dir" ] || continue
+	dir="${dir%/}"
+	[[ "$dir" =~ ^[0-9]+\.[0-9]+$ ]] || continue
+	if ! jq -e --arg dir "$dir" 'has($dir)' versions.json > /dev/null; then
+		rm -rf "$dir/"
+	fi
+done
+
 generated_warning() {
 	cat <<-EOH
 		#
