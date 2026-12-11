@@ -8,11 +8,11 @@
     "distributions": {
       "apache": "apache-trixie",
       "fpm": "fpm-trixie",
-      "fpm-alpine": "fpm-alpine3.23"
+      "fpm-alpine": "fpm-alpine3.25"
     },
-    "downloadUrl": "https://www.espocrm.com/downloads/EspoCRM-9.3.11.zip",
+    "downloadUrl": "https://www.espocrm.com/downloads/EspoCRM-9.3.12.zip",
     "phpVersion": "8.4",
-    "sha256": "526c42acbbe436be1aca441209e0e8291447cf14e127e10825cd50fbdaaad8e6",
+    "sha256": "ff1aed595c7418e14c5942af3943a6ce6443038de1d38eac9bc14f1143fe96e4",
     "templates": {
       "apache": "debian",
       "fpm": "debian",
@@ -23,6 +23,6 @@
       "fpm",
       "fpm-alpine"
     ],
-    "version": "9.3.11"
+    "version": "9.3.12"
   }
 }

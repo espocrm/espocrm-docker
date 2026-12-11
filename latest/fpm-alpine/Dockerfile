@@ -95,13 +95,13 @@ RUN { \
     echo 'date.timezone=UTC'; \
 } > ${PHP_INI_DIR}/conf.d/espocrm.ini
 
-ENV ESPOCRM_VERSION 9.3.11
-ENV ESPOCRM_SHA256 526c42acbbe436be1aca441209e0e8291447cf14e127e10825cd50fbdaaad8e6
+ENV ESPOCRM_VERSION 9.3.12
+ENV ESPOCRM_SHA256 ff1aed595c7418e14c5942af3943a6ce6443038de1d38eac9bc14f1143fe96e4
 
 WORKDIR /var/www/html
 
 RUN set -eux; \
-    curl -fSL "https://www.espocrm.com/downloads/EspoCRM-9.3.11.zip" -o EspoCRM.zip; \
+    curl -fSL "https://www.espocrm.com/downloads/EspoCRM-9.3.12.zip" -o EspoCRM.zip; \
     echo "${ESPOCRM_SHA256} *EspoCRM.zip" | sha256sum -c -; \
     unzip -q EspoCRM.zip -d /usr/src; \
     mv "/usr/src/EspoCRM-${ESPOCRM_VERSION}" /usr/src/espocrm; \
