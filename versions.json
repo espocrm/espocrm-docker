@@ -1,5 +1,5 @@
 {
-  "latest": {
+  "10.0": {
     "architectures": {
       "apache": "amd64, i386, arm32v5, arm32v7, arm64v8",
       "fpm": "amd64, i386, arm32v5, arm32v7, arm64v8",
@@ -10,9 +10,9 @@
       "fpm": "fpm-trixie",
       "fpm-alpine": "fpm-alpine3.23"
     },
-    "downloadUrl": "https://www.espocrm.com/downloads/EspoCRM-10.1.5.zip",
+    "downloadUrl": "https://www.espocrm.com/downloads/EspoCRM-10.0.13.zip",
     "phpVersion": "8.4",
-    "sha256": "51e07fbe89d1ed2a449dfc11256bc07b7fecd4f98548aef7180cdd297e2b7d22",
+    "sha256": "b8dc3dab742ad6e64696e7dd7257b98d1328bc37a97c400fc4e5197e5a63a03d",
     "templates": {
       "apache": "debian",
       "fpm": "debian",
@@ -23,6 +23,32 @@
       "fpm",
       "fpm-alpine"
     ],
-    "version": "10.1.5"
+    "version": "10.0.13"
+  },
+  "10.1": {
+    "architectures": {
+      "apache": "amd64, i386, arm32v5, arm32v7, arm64v8",
+      "fpm": "amd64, i386, arm32v5, arm32v7, arm64v8",
+      "fpm-alpine": "amd64, i386, arm32v6, arm32v7, arm64v8"
+    },
+    "distributions": {
+      "apache": "apache-trixie",
+      "fpm": "fpm-trixie",
+      "fpm-alpine": "fpm-alpine3.23"
+    },
+    "downloadUrl": "https://www.espocrm.com/downloads/EspoCRM-10.1.6.zip",
+    "phpVersion": "8.4",
+    "sha256": "f610f141b5880064c1ce295152fe53768e580758c5c3a7b11c284627ab7c1476",
+    "templates": {
+      "apache": "debian",
+      "fpm": "debian",
+      "fpm-alpine": "alpine"
+    },
+    "variantList": [
+      "apache",
+      "fpm",
+      "fpm-alpine"
+    ],
+    "version": "10.1.6"
   }
 }
