@@ -36,9 +36,9 @@
       "fpm": "fpm-trixie",
       "fpm-alpine": "fpm-alpine3.25"
     },
-    "downloadUrl": "https://www.espocrm.com/downloads/EspoCRM-10.1.7.zip",
+    "downloadUrl": "https://www.espocrm.com/downloads/EspoCRM-10.1.8.zip",
     "phpVersion": "8.4",
-    "sha256": "2f82db2e2400e9e39165290e4cb14ee6f6cc63804889bd21f7902393f509940f",
+    "sha256": "008bf74fcaf692718b40b37b4e45034e5ff179f7f5474e4f244edf32a0bbfce1",
     "templates": {
       "apache": "debian",
       "fpm": "debian",
@@ -49,6 +49,6 @@
       "fpm",
       "fpm-alpine"
     ],
-    "version": "10.1.7"
+    "version": "10.1.8"
   }
 }
