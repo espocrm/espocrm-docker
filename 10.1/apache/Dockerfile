@@ -113,13 +113,13 @@ RUN { \
 RUN set -eux; \
 	a2enmod rewrite ssl proxy proxy_wstunnel
 
-ENV ESPOCRM_VERSION 10.1.10
-ENV ESPOCRM_SHA256 b8bd9b23fa3b260e22be606b5dd8feb1bd82b7d8693be5646abd2671da898b54
+ENV ESPOCRM_VERSION 10.1.11
+ENV ESPOCRM_SHA256 8502c2bb8b673ff30524c43f5c5eaa41f10d5e9dd96e91cd98f9ca140fc3944e
 
 WORKDIR /var/www/html
 
 RUN set -eux; \
-    curl -fSL "https://www.espocrm.com/downloads/EspoCRM-10.1.10.zip" -o EspoCRM.zip; \
+    curl -fSL "https://www.espocrm.com/downloads/EspoCRM-10.1.11.zip" -o EspoCRM.zip; \
     echo "${ESPOCRM_SHA256} *EspoCRM.zip" | sha256sum -c -; \
     unzip -q EspoCRM.zip -d /usr/src; \
     cp -a "/usr/src/EspoCRM-${ESPOCRM_VERSION}/." /var/www/html/; \
